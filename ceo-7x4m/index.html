@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+<meta name="robots" content="noindex, nofollow" />
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>ФЦБ · Варианты дашборда AI CEO</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f6f7fa;
+        color: #192637;
+        font:
+          15px/1.45 Inter,
+          -apple-system,
+          BlinkMacSystemFont,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
+      }
+      main {
+        max-width: 1750px;
+        margin: auto;
+        padding: clamp(20px, 3vw, 54px);
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 14px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #d6dde5;
+      }
+      .brand {
+        font-size: 21px;
+        letter-spacing: -0.07em;
+        font-weight: 770;
+      }
+      .brand i {
+        font-style: normal;
+        color: #315486;
+        font-size: 17px;
+        margin-right: 6px;
+        letter-spacing: -0.14em;
+      }
+      .sample {
+        font-size: 12px;
+        color: #516278;
+      }
+      .sample:before {
+        content: '';
+        display: inline-block;
+        width: 7px;
+        height: 7px;
+        margin: 0 6px 1px 0;
+        background: #69927c;
+        border-radius: 50%;
+      }
+      h1 {
+        font-size: clamp(31px, 3.8vw, 60px);
+        letter-spacing: -0.065em;
+        line-height: 1.04;
+        font-weight: 610;
+        margin: 23px 0 11px;
+      }
+      .scope {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        margin-bottom: 19px;
+      }
+      .scope p {
+        margin: 0;
+        color: #526174;
+        font-size: 14px;
+      }
+      .roles {
+        display: flex;
+        align-items: center;
+        padding: 3px;
+        gap: 3px;
+        border: 1px solid #d5dbe3;
+        border-radius: 9px;
+        background: #e9edf2;
+      }
+      .roles button {
+        white-space: nowrap;
+        cursor: pointer;
+        font: 550 12px/1.2 inherit;
+        font-family: inherit;
+        color: #44546a;
+        background: none;
+        border: 1px solid transparent;
+        padding: 7px 10px;
+        border-radius: 6px;
+      }
+      .roles button[aria-pressed='true'] {
+        background: #fff;
+        border-color: #d5dce5;
+        box-shadow: 0 1px 3px #152b4420;
+        color: #1a293e;
+      }
+      .variants {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(10px, 1.3vw, 22px);
+      }
+      .card {
+        --line: #c7d7e9;
+        --tint: #dce8f8;
+        --accent: #285ba1;
+        --ink: #18375e;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: #fff;
+        overflow: hidden;
+        text-decoration: none;
+        color: var(--ink);
+        box-shadow: 0 2px 6px #17314b08;
+        transition:
+          transform 0.18s ease,
+          box-shadow 0.18s ease;
+      }
+      .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 25px #26395118;
+      }
+      .card:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #3971bd;
+        outline-offset: 3px;
+      }
+      .card.brief {
+        --line: #ded1bb;
+        --tint: #ebdfca;
+        --accent: #9d4c2b;
+        --ink: #4b3329;
+      }
+      .card.pulse {
+        --line: #355056;
+        --tint: #25414a;
+        --accent: #39786e;
+        --ink: #204c4c;
+      }
+      .pic {
+        padding: clamp(6px, 0.65vw, 12px);
+        background: var(--tint);
+        border-bottom: 1px solid var(--line);
+      }
+      .pic img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1.49;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 3px;
+        box-shadow: 0 2px 7px #17253624;
+      }
+      .words {
+        padding: 15px 16px 16px;
+        flex: 1;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+      }
+      .title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .seal {
+        color: var(--accent);
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        font-weight: 680;
+        min-width: 23px;
+        text-align: center;
+        line-height: 23px;
+        font-size: 12px;
+      }
+      .title h2 {
+        color: #1e2836;
+        font-weight: 640;
+        letter-spacing: -0.055em;
+        font-size: clamp(22px, 1.9vw, 31px);
+        margin: 0;
+        line-height: 1.1;
+      }
+      .words p {
+        color: #536174;
+        font-size: clamp(12px, 0.97vw, 15px);
+        margin: 9px 0 16px;
+        max-width: 37ch;
+      }
+      .open {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-top: 1px solid var(--line);
+        padding-top: 10px;
+        font-size: 12px;
+        font-weight: 620;
+      }
+      .open b {
+        font-size: 17px;
+        line-height: 1;
+      }
+      .info {
+        margin-top: 16px;
+        color: #526174;
+        font-size: 12px;
+      }
+      .info a {
+        color: inherit;
+        text-underline-offset: 3px;
+      }
+      @media (max-width: 800px) {
+        .variants {
+          grid-template-columns: 1fr;
+        }
+        .card {
+          display: grid;
+          grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+        }
+        .pic {
+          border: 0;
+        }
+        .words {
+          padding: 13px;
+        }
+        .scope {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .roles {
+          max-width: 100%;
+          flex-wrap: wrap;
+        }
+        .roles button {
+          font-size: 11px;
+          padding: 5px 7px;
+        }
+        .words p {
+          margin-bottom: 8px;
+        }
+        .open {
+          padding-top: 6px;
+        }
+      }
+      @media (max-width: 460px) {
+        .variants {
+          gap: 14px;
+        }
+        .card {
+          display: flex;
+        }
+        .words {
+          padding: 12px 14px;
+        }
+        .words p {
+          max-width: none;
+        }
+        .pic {
+          padding: 6px;
+        }
+        .roles {
+          gap: 0;
+        }
+        .scope {
+          gap: 9px;
+        }
+        .scope p {
+          font-size: 13px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand"><i aria-hidden="true">///</i> AI CEO</span
+        ><span class="sample">Учебные данные</span>
+      </header>
+      <h1>Дашборд исполнительного директора ФЦБ</h1>
+      <div class="scope">
+        <p>Три варианта оформления кабинета директора. Процессы взяты из документов ФЦБ, числа учебные.</p>
+        
+      </div>
+      <div class="variants">
+        <a class="card atlas" data-style="atlas" href="dashboard.html?style=atlas&amp;role=ceo"
+          ><div class="pic"><img src="previews/atlas-ceo.jpg" alt="Панорама, обзор ФЦБ" /></div>
+          <div class="words">
+            <div class="title">
+              <span class="seal">А</span>
+              <h2>Панорама</h2>
+            </div>
+            <p>
+              Договоры, оплаты и подачи по всей сети. Видно, какие офисы объясняют отставание.
+            </p>
+            <span class="open">Открыть дашборд <b>↗</b></span>
+          </div></a
+        >
+        <a class="card brief" data-style="brief" href="dashboard.html?style=brief&amp;role=ceo"
+          ><div class="pic"><img src="previews/brief-ceo.jpg" alt="Брифинг, обзор ФЦБ" /></div>
+          <div class="words">
+            <div class="title">
+              <span class="seal">Б</span>
+              <h2>Брифинг</h2>
+            </div>
+            <p>
+              Итоги месяца и один вопрос о бюджете. Директор может сравнить стоимость и последствия двух вариантов.
+            </p>
+            <span class="open">Открыть дашборд <b>↗</b></span>
+          </div></a
+        >
+        <a class="card pulse" data-style="pulse" href="dashboard.html?style=pulse&amp;role=ceo"
+          ><div class="pic"><img src="previews/pulse-ceo.jpg" alt="Пульт, обзор ФЦБ" /></div>
+          <div class="words">
+            <div class="title">
+              <span class="seal">В</span>
+              <h2>Пульт</h2>
+            </div>
+            <p>
+              Четыре результата сети на одном экране. Любое число раскрывается до сравнения и источника.
+            </p>
+            <span class="open">Открыть дашборд <b>↗</b></span>
+          </div></a
+        >
+      </div>
+      <p class="info">В каждом варианте работают фильтры, утренняя сводка, раскрытие цифр до источника и смена оформления.</p>
+    </main>
+    <script>
+      const names = { ceo: 'Директор ФЦБ', head: 'Руководитель юруправления', lawyer: 'Региональный юрист' };
+      const cards = [...document.querySelectorAll('[data-style]')];
+      const directorText = new Map(
+        cards.map((card) => [card.dataset.style, card.querySelector('.words p').textContent.trim()]),
+      );
+      const legalText = {
+        atlas: 'План, факт и выполнение по трем показателям. Сравнение юристов и городов.',
+        brief: 'Дело, по которому нужно действие, его срок и показатели юридического сопровождения.',
+        pulse: 'Помесячная динамика и прогноз по доступным городам. Строки отчетов открывают расчет.',
+      };
+      document.querySelectorAll('[data-role]').forEach((button) =>
+        button.addEventListener('click', () => {
+          const role = button.dataset.role;
+          document
+            .querySelectorAll('[data-role]')
+            .forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+          document.querySelectorAll('[data-style]').forEach((card) => {
+            const style = card.dataset.style;
+            card.querySelector('.words p').textContent =
+              role === 'ceo' ? directorText.get(style) : legalText[style];
+            card.href = 'dashboard.html?style=' + style + '&role=' + role;
+            const pic = card.querySelector('img');
+            pic.src = 'previews/' + style + '-' + role + '.jpg';
+            pic.alt = card.querySelector('h2').textContent + ' · ' + names[role];
+          });
+        }),
+      );
+    </script>
+  </body>
+</html>

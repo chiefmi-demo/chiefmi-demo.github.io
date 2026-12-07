@@ -32,6 +32,17 @@ main.page{--data-app-content-width:var(--data-app-dashboard-content-width);--dat
 [data-data-status] button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 [data-data-status] textarea{box-sizing:border-box;width:100%;max-width:640px;min-height:160px;resize:vertical;font:12px/1.5 monospace;color:inherit;background:transparent;border:1px solid currentColor;border-radius:6px;padding:8px}
 </style>
+<style id="hide-chatgpt-chrome">
+.dashboard-topbar,
+.dashboard-shell-loading-topbar,
+.dashboard-ask-anchor,
+.dashboard-ask-button,
+.dashboard-ask-menu,
+.dashboard-ask-panel,
+.dashboard-publish-button {
+  display: none !important;
+}
+</style>
 </head>
 <body>
 <div id="root" style="min-height:420px"><div data-data-status role="status">Loading dashboard…</div></div>
